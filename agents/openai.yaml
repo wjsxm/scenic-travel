@@ -1,4 +1,4 @@
 interface:
   display_name: "风景旅行海报"
-  short_description: "只换地点即可生成统一几何插画风提示词，支持竖版 3:4 和横版 4:3"
-  default_prompt: "用 $scenic-travel 为赛里木湖生成 3:4 风景旅行海报提示词。"
+  short_description: "输入地点直接生成几何风景旅行海报图片，支持竖版 3:4 和横版 4:3"
+  default_prompt: "用 $scenic-travel 直接生成一张赛里木湖的 3:4 风景旅行海报图片。"
